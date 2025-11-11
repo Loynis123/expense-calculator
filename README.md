@@ -1,16 +1,70 @@
-# React + Vite
+Expense Calculator 💰
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Простое веб-приложение для учета ежедневных расходов, построенное на React. Позволяет добавлять, просматривать и удалять траты, а также видеть общую сумму.
 
-Currently, two official plugins are available:
+ 1. Описание проекта
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Expense Calculator** — это одностраничное приложение (SPA), предназначенное для всех, кто хочет легко контролировать свои финансы. Оно помогает наглядно увидеть, куда уходят деньги.
 
-## React Compiler
+**Основные функции:**
+*   ➕ Добавление новой траты с указанием названия и суммы.
+*   👀 Просмотр списка всех трат.
+*   ❌ Удаление любой траты из списка.
+*   🧮 Автоматический подсчет общей суммы расходов.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+ 2. Установка и запуск
 
-## Expanding the ESLint configuration
+Чтобы запустить проект у себя локально, выполните следующие шаги:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1.  Клонируйте репозиторий:
+    ```bash
+    git clone https://github.com/ваш-логин/expense-calculator.git
+    ```
+2.  Перейдите в папку проекта:
+    ```bash
+    cd expense-calculator
+    ```
+3.  Установите зависимости (библиотеки, нужные для работы):
+    ```bash
+    npm install
+    ```
+4.  Запустите приложение:
+    ```bash
+    npm start
+    ```
+5.  Откройте браузер и перейдите по адресу [http://localhost:3000](http://localhost:3000). Приложение должно запуститься.
+
+ 3. Примеры использования
+
+  Добавление траты: Введите "Кофе" в поле "Название" и "150" в поле "Сумма", затем нажмите кнопку "Добавить".
+  Просмотр списка: Все добавленные траты появятся в списке ниже.
+  Подсчет суммы: Под списком автоматически отобразится общая сумма всех ваших трат.
+  
+ 4. Структура репозитория
+
+expense-calculator/
+├── public/              # Статические файлы (index.html, иконки)
+├── src/                 # Исходный код приложения
+│   ├── components/      # React-компоненты (например, ExpenseForm.js, ExpenseList.js)
+│   ├── App.js           # Главный компонент приложения
+│   ├── index.js         # Точка входа в приложение
+│   └── styles/          # CSS-файлы
+├── package.json         # Информация о проекте и его зависимостях
+└── README.md            # Этот файл
+
+ 5. Технологии и требования
+
+   Язык программирования:** JavaScript (ES6+)
+   Фреймворк: React 18.2
+   Node.js: Версия 16.x или выше
+   npm: Версия 8.x или выше
+   Операционная система: Любая (Windows, macOS, Linux)
+
+ 6. Авторы
+
+Гатилов Глеб ([@IvanIvanov](https://github.com/Loynis123) - Разработчик, создатель проекта.
+
+ 7. Обратная связь
+
+Есть вопросы или предложения? Свяжитесь со мной:
+*   Email: montash47l@gmail.com
