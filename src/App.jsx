@@ -2,19 +2,16 @@ import React, { useState } from 'react';
 import './App.css';
 
 function App() {
-  // Состояние для хранения списка расходов
   const [expenses, setExpenses] = useState([]);
-  // Состояние для полей ввода
   const [title, setTitle] = useState('');
   const [amount, setAmount] = useState('');
 
-  // Функция для добавления новой траты
   const addExpense = (e) => {
     e.preventDefault();
     
     if (title.trim() && amount.trim()) {
       const newExpense = {
-        id: Date.now(), // уникальный ID
+        id: Date.now(),
         title: title.trim(),
         amount: parseFloat(amount)
       };
@@ -25,12 +22,10 @@ function App() {
     }
   };
 
-  // Функция для удаления траты
   const deleteExpense = (id) => {
     setExpenses(expenses.filter(expense => expense.id !== id));
   };
 
-  // Подсчет общей суммы
   const totalAmount = expenses.reduce((sum, expense) => sum + expense.amount, 0);
 
   return (
@@ -41,7 +36,6 @@ function App() {
       </header>
 
       <main className="main-content">
-        {/* Форма добавления расходов */}
         <section className="add-expense">
           <h2>Добавить расход</h2>
           <form onSubmit={addExpense}>
@@ -66,14 +60,12 @@ function App() {
             <button type="submit">Добавить</button>
           </form>
         </section>
-
-        {/* Отображение общей суммы */}
+        
         <section className="total-section">
           <h2>Общая сумма расходов:</h2>
           <div className="total-amount">{totalAmount.toFixed(2)} руб</div>
         </section>
 
-        {/* Список расходов */}
         <section className="expenses-list">
           <h2>Список расходов</h2>
           {expenses.length === 0 ? (
